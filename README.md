@@ -81,24 +81,6 @@ The objective of this project is to create an interactive dashboard that enables
 - Year
 - Segment
 
-
-
-## Folder Structure
-
-
-Sales-Analytics-Dashboard/
-│
-├── Dashboard/
-│   └── Sales_Analytics_Dashboard.pbix
-│
-├── Data/
-│   └── superstore_cleaned_utf8.csv
-│
-├── Images/
-│   └── dashboard.png
-│
-└── README.md
-
 ## Skills Demonstrated
 
 - Data Cleaning
